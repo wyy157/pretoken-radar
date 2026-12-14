@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run tests
+        run: npm test
+      - name: Smoke-test the CLI on the sample snapshot
+        run: |
+          node bin/pretoken-radar.ts --input examples/sample-snapshot.json --format json --now 2026-01-01 > /tmp/report.json
+          node -e "const r = require('/tmp/report.json'); if (r.count !== 6) { console.error('unexpected count', r.count); process.exit(1); }"
+          node bin/pretoken-radar.ts --input examples/sample-snapshot.json --out /tmp/dashboard --now 2026-01-01 > /dev/null
+          test -f /tmp/dashboard/index.html && test -f /tmp/dashboard/data.js
+
+      
