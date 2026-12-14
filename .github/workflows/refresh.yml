@@ -1,0 +1,43 @@
+name: Daily data refresh
+
+# Regenerates the ranked board from the DefiLlama public API once a day and
+# commits it, so the repository always shows a current report and the
+# history of boards is preserved in git.
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate report and dashboard from live data
+        run: node bin/pretoken-radar.ts --top 100 --format md --out docs/dashboard > reports-latest.md
+      - name: Move report into place
+        run: |
+          mkdir -p reports
+          mv reports-latest.md reports/latest.md
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/latest.md docs/dashboard
+          if git diff --cached --quiet; then
+            echo "Board unchanged; nothing to commit."
+          else
+            git commit -m "chore(data): daily pre-token board refresh"
+            git push
+          fi
