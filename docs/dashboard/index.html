@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>pretoken-radar — pre-token protocol board</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>pretoken-radar</h1>
+      <p id="meta" class="meta"></p>
+      <p id="disclaimer" class="disclaimer"></p>
+    </header>
+
+    <section class="controls" aria-label="Filters">
+      <input id="search" type="search" placeholder="Search protocol…" aria-label="Search protocol" />
+      <select id="category" aria-label="Category"><option value="">All categories</option></select>
+      <select id="chain" aria-label="Chain"><option value="">All chains</option></select>
+      <span id="count" class="meta"></span>
+    </section>
+
+    <main>
+      <div class="table-wrap">
+        <table id="board">
+          <thead>
+            <tr>
+              <th data-key="rank" class="num">Rank</th>
+              <th data-key="name">Protocol</th>
+              <th data-key="category">Category</th>
+              <th data-key="tvl" class="num">TVL</th>
+              <th data-key="change7d" class="num">7d</th>
+              <th data-key="ageYears" class="num">Age</th>
+              <th data-key="score" class="num">Score</th>
+              <th data-key="multiple" class="num">Multiple</th>
+              <th data-key="impliedValue" class="num">Implied value</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <aside id="detail" aria-live="polite">
+        <p class="meta">Select a protocol to see its score breakdown and research checklist.</p>
+      </aside>
+    </main>
+
+    <footer>
+      <p class="meta">
+        Data: DefiLlama public API. Model: score = 0.65·logTVL + 0.15·growth + 0.20·age;
+        implied = TVL × 0.3·10<sup>score</sup>. See docs/model.md in the repository.
+      </p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
