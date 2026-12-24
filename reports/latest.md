@@ -1,111 +1,111 @@
 # Pre-token protocol radar
 
-Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 9335 protocols, ranked 100 pre-token candidates.
+Generated 2026-12-24T10:14:44.480Z from https://api.llama.fi/protocols. Scanned 9342 protocols, ranked 100 pre-token candidates.
 
 > Research tool only — not financial advice. Rankings come from a transparent heuristic over public DefiLlama data; a listed protocol may never launch a token. Verify every link against official sources and beware fake claim sites.
 
 | Rank | Protocol | Category | Chains | TVL | 7d | Age | Score | Multiple | Implied value |
 | ---: | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | [Binance staked ETH](https://www.binance.com/en/wbeth) | Liquid Staking | Ethereum, Binance | $5.94B | +9.6% | 3.7y | 0.899 | 2.38x | $14.12B |
-| 2 | [WBTC](https://wbtc.network/) | Bridge | Bitcoin | $5.58B | +6.9% | n/a | 0.711 | 1.54x | $8.61B |
-| 3 | [Binance Bitcoin](https://www.binance.com/en/collateral-btokens) | Bridge | Bitcoin | $3.22B | +6.2% | 2.3y | 0.827 | 2.01x | $6.49B |
-| 4 | [TENET](https://tenet.network/) | Bridge | Ethereum | $3.12B | -5.7% | 1.8y | 0.780 | 1.81x | $5.63B |
-| 5 | [Sentora Curator](https://sentora.com/) | Risk Curators | Ethereum, Ink, Solana, Tempo, Plasma | $2.65B | +3.9% | 1.2y | 0.768 | 1.76x | $4.65B |
-| 6 | [Steakhouse Financial](https://www.steakhouse.financial/) | Risk Curators | Base, Ethereum, Robinhood Chain, Arbitrum, Solana, X Layer, Arc, Monad, Katana, Polygon, Unichain, Corn | $2.27B | +4.7% | 1.6y | 0.787 | 1.84x | $4.17B |
-| 7 | [Base Bridge](https://docs.base.org/base-chain/network-information/bridges-mainnet) | Canonical Bridge | Ethereum | $2.14B | +2.9% | n/a | 0.705 | 1.52x | $3.25B |
-| 8 | [Coinbase Bridge](https://help.coinbase.com/en/exchange/crypto-transfers/wrapped-assets) | Bridge | Bitcoin, Ripple, Cardano, Doge, Litecoin | $1.87B | -38.2% | 1.8y | 0.742 | 1.66x | $3.09B |
-| 9 | [CCIP](https://chain.link/cross-chain) | Bridge | Ethereum, Solana, Avalanche, Hyperliquid L1, Base, Arbitrum, Bittensor EVM, Ronin, 0G, Pharos, Optimism, Binance, BOB, World Chain, Astar, zkSync Era, Polygon, Linea, HashKey Chain, Sonic, Shibarium | $1.71B | +7.9% | 0.6y | 0.741 | 1.65x | $2.83B |
-| 10 | [Veda](https://veda.tech) | Onchain Capital Allocator | Ink, Ethereum, Optimism, Monad, Plasma, Hyperliquid L1, Base, Arbitrum, Berachain, Sonic, Binance, BOB, Scroll | $1.31B | +7.3% | 1.8y | 0.804 | 1.91x | $2.49B |
-| 11 | [Gauntlet](https://www.gauntlet.xyz) | Risk Curators | Base, Binance, Ethereum, Arbitrum, Arc, Stable, Morph, X Layer, Solana, Hyperliquid L1, Polygon, Optimism, Unichain, Katana, Tempo | $1.33B | +2.8% | 1.6y | 0.784 | 1.83x | $2.42B |
-| 12 | [USDD](https://usdd.io/) | CDP | Tron, Ethereum, Binance | $929.91M | +0.6% | 1.8y | 0.783 | 1.82x | $1.69B |
-| 13 | [Unit](https://hyperunit.xyz/deposit) | Bridge | Bitcoin, Zcash, Ethereum, Solana, Plasma, Monad, Base, Avalanche | $851.53M | +5.6% | 1.9y | 0.787 | 1.84x | $1.56B |
-| 14 | [Upshift](https://app.upshift.finance) | Onchain Capital Allocator | Ethereum, Stellar, Avalanche, Flare, Monad, Hyperliquid L1, Solana, Fluent, Plasma, Base, Citrea, Sui, Binance, Mezo, Ink | $626.17M | +7.5% | 2.1y | 0.771 | 1.77x | $1.11B |
-| 15 | [Kraken Bitcoin](https://www.kraken.com/kbtc) | Bridge | Bitcoin | $586.54M | +6.1% | 2.2y | 0.769 | 1.76x | $1.03B |
-| 16 | [Binance Staked SOL](https://www.binance.com/en/solana-staking) | Liquid Staking | Solana | $508.45M | +6.5% | 2.3y | 0.761 | 1.73x | $879.92M |
-| 17 | [Liquid Collective](https://liquidcollective.io) | Liquid Staking | Ethereum | $423.43M | +9.9% | 3.4y | 0.803 | 1.91x | $807.69M |
-| 18 | [Aster Bridge](https://www.asterdex.com) | Bridge | Binance, Ethereum, Arbitrum, Solana, Scroll | $451.29M | +2.5% | 2.5y | 0.753 | 1.70x | $766.05M |
-| 19 | [Nonce Capital](https://nonce-capital.xyz/) | Risk Curators | Ethereum, Optimism | $455.54M | +9.2% | 0.2y | 0.653 | 1.35x | $614.30M |
-| 20 | RocketSwap Anubis V2 | Dexs | Anubis | $452.34M | +2.4% | 0.5y | 0.653 | 1.35x | $610.83M |
-| 21 | [Coinbase Wrapped Staked ETH](https://www.coinbase.com/price/coinbase-wrapped-staked-eth) | Liquid Staking | Ethereum | $300.94M | +9.0% | 4.2y | 0.802 | 1.90x | $572.19M |
-| 22 | [Defi Saver Asset Management](https://defisaver.com/) | CDP Manager | Ethereum, Arbitrum, Optimism, Base | $429.12M | +10.7% | n/a | 0.638 | 1.30x | $559.63M |
-| 23 | [Polymarket International](https://polymarket.com) | Prediction Market | Polygon | $291.43M | +0.4% | 5.2y | 0.785 | 1.83x | $532.53M |
-| 24 | [Robinhood Chain Bridge](https://robinhood.com/us/en/chain/) | Canonical Bridge | Ethereum | $362.01M | +6.8% | 0.5y | 0.639 | 1.31x | $473.01M |
-| 25 | [Function FBTC](https://www.fxn.xyz) | Bridge | Bitcoin | $300.91M | +6.3% | 2.4y | 0.716 | 1.56x | $469.96M |
-| 26 | [CIAN Yield Layer](https://yieldlayer.cian.app/vaults/0xB13aa2d0345b0439b064f26B82D8dCf3f508775d?chainId=1&utm_source=TPFDZE) | Yield Aggregator | Mantle, Ethereum, Arbitrum, Optimism, Base, Binance, Scroll | $267.32M | +7.7% | 2.1y | 0.693 | 1.48x | $395.88M |
-| 27 | [Galaxy Curation](https://www.galaxy.com/) | Risk Curators | Stable, Arc, Ethereum, Solana, Base, Robinhood Chain | $308.16M | +1.2% | 0.6y | 0.621 | 1.25x | $386.08M |
-| 28 | [Bittensor dTAO](https://bittensor.com) | Dexs | Bittensor | $253.55M | -0.6% | 0.3y | 0.583 | 1.15x | $291.18M |
-| 29 | [BitFi Basis](https://www.bitfi.one) | Basis Trading | Binance, Pharos, Ethereum, Base, Solana, Bitlayer, Hemi, CORE | $201.40M | +17.3% | 1.9y | 0.671 | 1.41x | $283.04M |
-| 30 | [Symbiotic](https://symbiotic.fi) | Collateral Markets | Ethereum | $188.90M | +12.6% | 2.5y | 0.691 | 1.47x | $278.10M |
-| 31 | [World Chain Bridge](https://world.org/) | Canonical Bridge | Ethereum | $215.82M | +27.7% | n/a | 0.602 | 1.20x | $258.88M |
-| 32 | Obex | Onchain Capital Allocator | Ethereum | $229.26M | +0.1% | 0.0y | 0.562 | 1.10x | $251.12M |
-| 33 | [Stellar DeFi Hub](https://stellardefihub.com/) | Farm | Stellar | $190.68M | +29.9% | 0.4y | 0.612 | 1.23x | $234.01M |
-| 34 | [Mellow Core](https://app.mellow.finance/vaults) | Onchain Capital Allocator | Ethereum, Robinhood Chain, RSK, Mezo, Monad | $177.77M | +12.3% | 0.9y | 0.603 | 1.20x | $213.77M |
-| 35 | [Lagoon](https://lagoon.finance) | Onchain Capital Allocator | Ethereum, Arbitrum, Base, Binance, Avalanche, Hyperliquid L1, Plasma, TAC, Rayls, Arc, Hemi, Linea, Monad, Robinhood Chain, Optimism, Katana, Sonic, Mantle, Berachain, Flare, Polygon, Unichain, World Chain | $157.55M | +5.0% | 2.0y | 0.634 | 1.29x | $203.71M |
-| 36 | [Circle Bitcoin](https://www.circle.com/cirbtc) | Bridge | Bitcoin | $179.18M | +7.5% | 0.5y | 0.577 | 1.13x | $203.12M |
-| 37 | [RockawayX](https://rockawayx.com/) | Risk Curators | Ethereum, Solana, Pharos, Monad, Hyperliquid L1, Base, Binance, Citrea, Etherlink, Plume Mainnet, Sei | $178.59M | -7.4% | 0.7y | 0.563 | 1.10x | $195.79M |
-| 38 | [GTBTC](https://www.gate.com/staking/BTC) | Restaked BTC | Bitcoin | $164.07M | +6.6% | 1.1y | 0.596 | 1.18x | $194.33M |
-| 39 | [Hive Protocol](https://hive.bsquared.network/) | Chain | BSquared | $138.28M | +6.5% | 2.6y | 0.657 | 1.36x | $188.14M |
-| 40 | [Hyperithm](https://www.hyperithm.com) | Risk Curators | Monad, Ethereum, Arbitrum, Plasma, Solana, Hyperliquid L1, Katana, Stable, XRPL EVM, Binance | $151.99M | +0.8% | 1.6y | 0.604 | 1.20x | $183.12M |
-| 41 | [stHYPE](https://app.valantis.xyz) | Liquid Staking | Hyperliquid L1 | $147.47M | +6.6% | 1.4y | 0.602 | 1.20x | $176.92M |
-| 42 | [Figure Markets Exchange](https://www.figuremarkets.com/crypto-exchange/) | OTC Marketplace | Provenance | $149.06M | -0.6% | 1.4y | 0.590 | 1.17x | $174.01M |
-| 43 | [Aera V3](https://www.aera.finance) | Onchain Capital Allocator | Base, Ethereum, Morph, Arbitrum, Optimism | $143.15M | +3.8% | 1.5y | 0.597 | 1.19x | $169.80M |
-| 44 | [DFDV Staked SOL](https://defidevcorp.com/?tab=dfdvSOLcom) | Liquid Staking | Solana | $137.64M | +10.0% | 1.4y | 0.601 | 1.20x | $164.72M |
-| 45 | [Clearstar](https://clearstar.xyz) | Risk Curators | Base, Flare, Ethereum, Monad, Hyperliquid L1, Katana, Starknet, Arc, Arbitrum, Hemi, Polygon, Unichain | $130.70M | +13.2% | 1.6y | 0.610 | 1.22x | $159.80M |
-| 46 | [Tonstakers LSD](https://tonstakers.com) | Liquid Staking | TON | $112.68M | +2.6% | 3.3y | 0.662 | 1.38x | $155.08M |
-| 47 | [Lofty](https://www.lofty.ai) | RWA | Algorand | $101.45M | +0.0% | 4.4y | 0.685 | 1.45x | $147.25M |
-| 48 | [FAssets](https://fassets.au.cc/) | Bridge | Ripple, Flare | $125.26M | +13.0% | 1.2y | 0.588 | 1.16x | $145.64M |
-| 49 | [Lightning Network](https://lightning.network/) | Payments | Bitcoin | $140.39M | +7.2% | n/a | 0.527 | 1.01x | $141.80M |
-| 50 | [Curvance](https://app.curvance.com) | Lending | Monad | $124.00M | -3.4% | 1.1y | 0.551 | 1.07x | $132.40M |
-| 51 | [Nexus BTC](https://www.bit.com/) | Bridge | Bitcoin | $89.40M | +63.2% | 2.1y | 0.675 | 1.42x | $127.03M |
-| 52 | [R25](https://www.r25.xyz/) | RWA | Pharos, Sui | $116.82M | +13.8% | 0.7y | 0.554 | 1.07x | $125.38M |
-| 53 | [Theo Network thUSD](https://app.theo.xyz/) | RWA | Ethereum | $125.66M | -1.6% | 0.3y | 0.516 | 0.99x | $123.82M |
-| 54 | [3Jane Lending](https://www.3jane.xyz/) | Uncollateralized Lending | Ethereum | $107.99M | +12.4% | 1.3y | 0.576 | 1.13x | $122.12M |
-| 55 | [Ember](https://ember.so/) | RWA | Ethereum, Sui, Base, Pharos, Monad, Arbitrum, Binance | $106.55M | +1.3% | 1.3y | 0.555 | 1.08x | $114.65M |
-| 56 | [Phantom SOL](https://phantom.com/) | Liquid Staking | Solana | $97.91M | +4.2% | 1.6y | 0.568 | 1.11x | $108.66M |
-| 57 | [JPool](https://app.jpool.one) | Liquid Staking | Solana | $75.92M | +6.2% | 5.0y | 0.668 | 1.40x | $105.97M |
-| 58 | [Tydro](https://tydro.com/) | Lending | Ink | $99.82M | n/a | 1.2y | 0.542 | 1.05x | $104.42M |
-| 59 | [Valos](https://valos.io/) | RWA | Monad | $106.84M | -0.1% | 0.4y | 0.510 | 0.97x | $103.79M |
-| 60 | [Avant avUSD](https://app.avantprotocol.com/products) | Basis Trading | Avalanche | $88.78M | +3.0% | 1.6y | 0.557 | 1.08x | $95.93M |
-| 61 | [K3 Capital](https://k3.capital) | Risk Curators | Monad, Ethereum, Optimism, Base, Plasma, Hyperliquid L1, Arbitrum, Binance, Unichain, Avalanche | $87.71M | +2.5% | 1.6y | 0.555 | 1.08x | $94.42M |
-| 62 | [Shift DeFi](https://shiftdefi.com/) | Yield | Ethereum, Base | $99.80M | +0.1% | 0.2y | 0.495 | 0.94x | $93.51M |
-| 63 | [b14g](https://www.b14g.xyz/) | Restaking | Bitcoin, CORE, Babylon Genesis | $85.54M | -12.3% | 2.0y | 0.548 | 1.06x | $90.71M |
-| 64 | [Re7 Labs](https://www.re7labs.xyz) | Risk Curators | Ethereum, World Chain, Solana, Base, Optimism, Starknet, Avalanche, Etherlink, TAC, Plume Mainnet, Linea, Binance, Sonic, Unichain, BOB, Berachain, Arc, Polygon, Plasma | $80.33M | +16.9% | 1.6y | 0.571 | 1.12x | $89.65M |
-| 65 | [Extended Perps](https://app.extended.exchange) | Derivatives | Arc, Ethereum, Starknet | $79.51M | +0.4% | 1.8y | 0.552 | 1.07x | $84.97M |
-| 66 | [Popdex Bridge](https://popdex.xyz/) | Canonical Bridge | Arbitrum, Morph | $91.35M | +1.3% | 0.2y | 0.489 | 0.92x | $84.41M |
-| 67 | [exSat Staking BTC](https://exsat.network/app/bridge) | Bridge | Bitcoin | $74.55M | +5.6% | 2.1y | 0.572 | 1.12x | $83.41M |
-| 68 | [IPOR Fusion](https://app.ipor.io/fusion) | Onchain Capital Allocator | Base, Ethereum, Hyperliquid L1, Arbitrum, Katana, Unichain, Plasma, Avalanche, Monad, Ink, Robinhood Chain, Flare | $68.58M | +13.1% | 2.3y | 0.583 | 1.15x | $78.85M |
-| 69 | [Keyrock](https://keyrock.com/) | Risk Curators | Arc, Ethereum | $78.66M | -4.8% | 0.3y | 0.468 | 0.88x | $69.34M |
-| 70 | zkSync Era txBridge | Canonical Bridge | Ethereum | $77.06M | +5.7% | n/a | 0.468 | 0.88x | $67.96M |
-| 71 | [Gami Labs](https://gamilabs.io/) | Risk Curators | Stellar, Ethereum, Base, Flare, Avalanche, Robinhood Chain, Hemi | $72.43M | +2.6% | 0.6y | 0.486 | 0.92x | $66.51M |
-| 72 | [Bitget bgBTC](https://www.bitget.com/) | Bridge | Bitcoin | $67.26M | +6.8% | 1.2y | 0.518 | 0.99x | $66.47M |
-| 73 | [3F](https://www.3f.xyz/) | Leveraged Farming | Ethereum, Base | $63.37M | +39.1% | 0.6y | 0.535 | 1.03x | $65.10M |
-| 74 | [Circle Gateway](https://www.circle.com/gateway) | Cross Chain Bridge | Ethereum, Arc | $70.68M | -1.4% | 0.5y | 0.472 | 0.89x | $62.92M |
-| 75 | [Reti Pooling](https://reti.nodely.io/) | Staking Pool | Algorand | $64.27M | -14.2% | 1.9y | 0.514 | 0.98x | $62.91M |
-| 76 | [Polymarket Perps](https://polymarket.com) | Derivatives | Polygon | $69.82M | +1.3% | 0.3y | 0.466 | 0.88x | $61.30M |
-| 77 | [Bybit Staked SOL](https://www.bybit.com/en/web3/staking/BybitSOL) | Liquid Staking | Solana | $55.82M | +5.0% | 2.2y | 0.549 | 1.06x | $59.27M |
-| 78 | [Armitage by Wintermute](https://armitage.wintermute.com) | Risk Curators | Ethereum, Base | $66.63M | -2.7% | 0.6y | 0.470 | 0.89x | $59.04M |
-| 79 | Phase Delegation | Liquid Staking | Solana | $65.68M | +6.4% | 0.3y | 0.471 | 0.89x | $58.22M |
-| 80 | [Stacks sBTC](https://docs.stacks.co/more-guides/sbtc) | Bridge | Bitcoin | $53.51M | +5.8% | 2.0y | 0.534 | 1.03x | $54.96M |
-| 81 | [StackingDAO](https://app.stackingdao.com) | Liquid Staking | Stacks | $48.01M | +7.9% | 3.0y | 0.578 | 1.14x | $54.50M |
-| 82 | [Tori Finance](https://tori.finance/) | Basis Trading | Ethereum | $60.64M | -1.3% | 0.5y | 0.459 | 0.86x | $52.35M |
-| 83 | [USDCx](https://www.circle.com/xreserve) | Stablecoin Wrapper | Ethereum | $60.72M | -1.8% | 0.5y | 0.458 | 0.86x | $52.32M |
-| 84 | [Flux Finance](https://fluxfinance.com) | Lending | Ethereum | $43.30M | +0.1% | 3.9y | 0.597 | 1.19x | $51.40M |
-| 85 | [Arrakis Modular](https://arrakis.finance/) | Liquidity Manager | Ethereum, Base, Arbitrum, Plasma, Robinhood Chain, Binance | $49.65M | +5.8% | 2.2y | 0.535 | 1.03x | $51.10M |
-| 86 | [Rysk V12](https://app.rysk.finance) | Options Vault | Hyperliquid L1, Ethereum | $48.23M | +13.4% | 1.5y | 0.510 | 0.97x | $46.77M |
-| 87 | [TxFlow Bridge](https://txflow.com/) | Bridge | Arbitrum, Ethereum, Solana, Bitcoin, Binance, Base, Sui, Polygon, Doge, Avalanche, Tron, Optimism, Aptos, Hyperliquid L1, Ripple | $51.38M | +9.0% | 0.7y | 0.469 | 0.88x | $45.42M |
-| 88 | AZverse Perps | Derivatives | Arbitrum, Binance, Ethereum, Bitcoin, Berachain | $52.15M | +0.1% | 0.4y | 0.442 | 0.83x | $43.31M |
-| 89 | [Tulipa Capital](https://www.tulipa.capital) | Risk Curators | Ethereum, Base, Avalanche, Berachain, Binance, BOB, Monad, TAC | $43.10M | +11.5% | 1.6y | 0.503 | 0.96x | $41.17M |
-| 90 | [SolvBTC LSTs](https://solv.finance) | Restaked BTC | Ethereum, Bitcoin | $41.15M | +6.4% | 2.2y | 0.521 | 0.99x | $40.95M |
-| 91 | [Exponent Yield Exchange](https://www.exponent.finance/) | Yield | Solana | $42.57M | +1.8% | 1.9y | 0.500 | 0.95x | $40.39M |
-| 92 | [JagPool Staked SOL](https://www.jagpool.xyz/) | Liquid Staking | Solana | $45.89M | +6.5% | 0.9y | 0.465 | 0.88x | $40.18M |
-| 93 | [Loopscale Lending](https://loop.sl) | Lending | Solana | $43.83M | +3.1% | 1.4y | 0.482 | 0.91x | $39.87M |
-| 94 | [Arcus Perps](https://arcus.xyz/) | Derivatives | Robinhood Chain | $47.60M | -3.0% | 0.5y | 0.431 | 0.81x | $38.54M |
-| 95 | [Zircuit Staking](https://app.zircuit.com/liquidity-hub) | Farm | Ethereum, Zircuit | $36.52M | +9.7% | 2.8y | 0.545 | 1.05x | $38.42M |
-| 96 | [RSK Bridge](https://rootstock.io/) | Canonical Bridge | Bitcoin, Ethereum, RSK | $48.16M | +5.9% | n/a | 0.424 | 0.80x | $38.39M |
-| 97 | [Solv Strategies](https://solv.finance) | Onchain Capital Allocator | Binance, Avalanche, Ethereum, Berachain, BOB | $38.81M | +7.3% | 1.6y | 0.488 | 0.92x | $35.82M |
-| 98 | [Yuzu Money](https://app.yuzu.money) | Yield | Plasma, Ethereum, Monad | $40.93M | +2.8% | 1.1y | 0.459 | 0.86x | $35.36M |
-| 99 | [Noon](https://app.noon.capital) | Yield | Ethereum, Base, Sui, Berachain, Starknet, Hyperliquid L1, TAC, Sophon, zkSync Era | $38.37M | -0.4% | 1.9y | 0.487 | 0.92x | $35.30M |
-| 100 | [Axis](https://axis.to) | Basis Trading | Ethereum | $44.46M | -2.5% | 0.3y | 0.420 | 0.79x | $35.08M |
+| 1 | [Binance staked ETH](https://www.binance.com/en/wbeth) | Liquid Staking | Ethereum, Binance | $6.10B | +11.5% | 3.7y | 0.902 | 2.39x | $14.60B |
+| 2 | [WBTC](https://wbtc.network/) | Bridge | Bitcoin | $5.66B | +7.2% | n/a | 0.712 | 1.55x | $8.75B |
+| 3 | [Binance Bitcoin](https://www.binance.com/en/collateral-btokens) | Bridge | Bitcoin | $3.29B | +6.8% | 2.3y | 0.828 | 2.02x | $6.64B |
+| 4 | [TENET](https://tenet.network/) | Bridge | Ethereum | $3.09B | -5.8% | 1.8y | 0.779 | 1.81x | $5.58B |
+| 5 | [Sentora Curator](https://sentora.com/) | Risk Curators | Ethereum, Ink, Solana, Tempo, Plasma | $2.66B | +4.1% | 1.2y | 0.768 | 1.76x | $4.67B |
+| 6 | [Steakhouse Financial](https://www.steakhouse.financial/) | Risk Curators | Base, Ethereum, Robinhood Chain, Arbitrum, Solana, X Layer, Arc, Monad, Katana, Polygon, Unichain, Corn | $2.28B | +4.6% | 1.6y | 0.787 | 1.84x | $4.19B |
+| 7 | [Base Bridge](https://docs.base.org/base-chain/network-information/bridges-mainnet) | Canonical Bridge | Ethereum | $2.16B | +2.1% | n/a | 0.704 | 1.52x | $3.28B |
+| 8 | [Coinbase Bridge](https://help.coinbase.com/en/exchange/crypto-transfers/wrapped-assets) | Bridge | Bitcoin, Ripple, Cardano, Doge, Litecoin | $1.90B | -37.9% | 1.8y | 0.742 | 1.66x | $3.15B |
+| 9 | [CCIP](https://chain.link/cross-chain) | Bridge | Ethereum, Solana, Avalanche, Hyperliquid L1, Base, Arbitrum, Bittensor EVM, Ronin, 0G, Pharos, Optimism, Binance, BOB, World Chain, Astar, zkSync Era, Polygon, Linea, HashKey Chain, Shibarium, Sonic | $1.72B | +7.7% | 0.6y | 0.741 | 1.65x | $2.84B |
+| 10 | [Veda](https://veda.tech) | Onchain Capital Allocator | Ink, Ethereum, Optimism, Monad, Plasma, Hyperliquid L1, Base, Arbitrum, Berachain, Sonic, Binance, BOB, Scroll | $1.33B | +9.0% | 1.8y | 0.807 | 1.92x | $2.56B |
+| 11 | [Gauntlet](https://www.gauntlet.xyz) | Risk Curators | Base, Binance, Ethereum, Arbitrum, Arc, Stable, Morph, X Layer, Solana, Hyperliquid L1, Polygon, Optimism, Unichain, Katana, Tempo | $1.33B | +4.4% | 1.6y | 0.787 | 1.84x | $2.45B |
+| 12 | [USDD](https://usdd.io/) | CDP | Tron, Ethereum, Binance | $925.15M | +2.1% | 1.8y | 0.785 | 1.83x | $1.69B |
+| 13 | [Unit](https://hyperunit.xyz/deposit) | Bridge | Bitcoin, Zcash, Ethereum, Solana, Plasma, Monad, Base, Avalanche | $875.78M | +5.9% | 1.9y | 0.790 | 1.85x | $1.62B |
+| 14 | [Upshift](https://app.upshift.finance) | Onchain Capital Allocator | Ethereum, Stellar, Avalanche, Flare, Monad, Hyperliquid L1, Solana, Fluent, Plasma, Base, Citrea, Sui, Binance, Mezo, Ink | $630.95M | +5.9% | 2.1y | 0.769 | 1.76x | $1.11B |
+| 15 | [Kraken Bitcoin](https://www.kraken.com/kbtc) | Bridge | Bitcoin | $596.97M | +6.4% | 2.2y | 0.771 | 1.77x | $1.06B |
+| 16 | [Binance Staked SOL](https://www.binance.com/en/solana-staking) | Liquid Staking | Solana | $519.05M | +7.2% | 2.3y | 0.764 | 1.74x | $905.04M |
+| 17 | [Aster Bridge](https://www.asterdex.com) | Bridge | Binance, Ethereum, Arbitrum, Solana, Scroll | $454.49M | +4.7% | 2.5y | 0.757 | 1.71x | $779.26M |
+| 18 | [Liquid Collective](https://liquidcollective.io) | Liquid Staking | Ethereum | $377.91M | -2.9% | 3.4y | 0.771 | 1.77x | $669.87M |
+| 19 | [Nonce Capital](https://nonce-capital.xyz/) | Risk Curators | Ethereum, Optimism | $463.61M | +10.4% | 0.2y | 0.657 | 1.36x | $630.65M |
+| 20 | RocketSwap Anubis V2 | Dexs | Anubis | $454.18M | +2.4% | 0.5y | 0.654 | 1.35x | $614.05M |
+| 21 | [Coinbase Wrapped Staked ETH](https://www.coinbase.com/price/coinbase-wrapped-staked-eth) | Liquid Staking | Ethereum | $309.02M | +11.9% | 4.2y | 0.809 | 1.93x | $597.70M |
+| 22 | [Defi Saver Asset Management](https://defisaver.com/) | CDP Manager | Ethereum, Arbitrum, Optimism, Base | $439.17M | +10.3% | n/a | 0.640 | 1.31x | $574.84M |
+| 23 | [Polymarket International](https://polymarket.com) | Prediction Market | Polygon | $297.34M | +2.8% | 5.2y | 0.791 | 1.85x | $550.67M |
+| 24 | [Robinhood Chain Bridge](https://robinhood.com/us/en/chain/) | Canonical Bridge | Ethereum | $367.98M | +7.3% | 0.5y | 0.641 | 1.31x | $483.44M |
+| 25 | [Function FBTC](https://www.fxn.xyz) | Bridge | Bitcoin | $305.59M | +6.7% | 2.4y | 0.719 | 1.57x | $479.82M |
+| 26 | [CIAN Yield Layer](https://yieldlayer.cian.app/vaults/0xB13aa2d0345b0439b064f26B82D8dCf3f508775d?chainId=1&utm_source=TPFDZE) | Yield Aggregator | Mantle, Ethereum, Arbitrum, Optimism, Base, Binance, Scroll | $271.26M | +5.7% | 2.1y | 0.692 | 1.47x | $400.00M |
+| 27 | [Galaxy Curation](https://www.galaxy.com/) | Risk Curators | Stable, Arc, Ethereum, Solana, Base, Robinhood Chain | $308.21M | +1.0% | 0.6y | 0.621 | 1.25x | $385.99M |
+| 28 | [Bittensor dTAO](https://bittensor.com) | Dexs | Bittensor | $263.87M | +0.4% | 0.3y | 0.588 | 1.16x | $306.90M |
+| 29 | [Figure Markets Exchange](https://www.figuremarkets.com/crypto-exchange/) | OTC Marketplace | Provenance | $200.05M | +42.0% | 1.4y | 0.689 | 1.47x | $293.23M |
+| 30 | [Symbiotic](https://symbiotic.fi) | Collateral Markets | Ethereum | $195.11M | +14.2% | 2.5y | 0.697 | 1.49x | $291.15M |
+| 31 | [World Chain Bridge](https://world.org/) | Canonical Bridge | Ethereum | $232.43M | +29.6% | n/a | 0.612 | 1.23x | $285.40M |
+| 32 | [BitFi Basis](https://www.bitfi.one) | Basis Trading | Binance, Pharos, Ethereum, Base, Solana, Bitlayer, Hemi, CORE | $204.41M | +6.0% | 1.9y | 0.653 | 1.35x | $276.09M |
+| 33 | Obex | Onchain Capital Allocator | Ethereum | $229.32M | +0.1% | 0.0y | 0.563 | 1.10x | $251.28M |
+| 34 | [Stellar DeFi Hub](https://stellardefihub.com/) | Farm | Stellar | $196.22M | +28.9% | 0.4y | 0.613 | 1.23x | $241.44M |
+| 35 | [Mellow Core](https://app.mellow.finance/vaults) | Onchain Capital Allocator | Ethereum, Robinhood Chain, RSK, Mezo, Monad | $182.03M | +13.6% | 0.9y | 0.608 | 1.22x | $221.23M |
+| 36 | [Circle Bitcoin](https://www.circle.com/cirbtc) | Bridge | Bitcoin | $181.71M | +6.9% | 0.5y | 0.578 | 1.13x | $206.19M |
+| 37 | [Lagoon](https://lagoon.finance) | Onchain Capital Allocator | Ethereum, Arbitrum, Base, Binance, Avalanche, Hyperliquid L1, Plasma, TAC, Rayls, Arc, Hemi, Linea, Monad, Robinhood Chain, Optimism, Katana, Sonic, Mantle, Berachain, Flare, Polygon, Unichain, World Chain | $157.56M | +4.9% | 2.0y | 0.634 | 1.29x | $203.67M |
+| 38 | [GTBTC](https://www.gate.com/staking/BTC) | Restaked BTC | Bitcoin | $166.56M | +7.4% | 1.1y | 0.599 | 1.19x | $198.58M |
+| 39 | [RockawayX](https://rockawayx.com/) | Risk Curators | Ethereum, Solana, Pharos, Monad, Hyperliquid L1, Base, Binance, Citrea, Etherlink, Plume Mainnet, Sei | $179.44M | -6.6% | 0.7y | 0.565 | 1.10x | $197.58M |
+| 40 | [stHYPE](https://app.valantis.xyz) | Liquid Staking | Hyperliquid L1 | $156.20M | +9.0% | 1.4y | 0.612 | 1.23x | $191.60M |
+| 41 | [Hive Protocol](https://hive.bsquared.network/) | Chain | BSquared | $140.34M | +6.5% | 2.6y | 0.658 | 1.37x | $191.60M |
+| 42 | [Hyperithm](https://www.hyperithm.com) | Risk Curators | Monad, Ethereum, Arbitrum, Plasma, Solana, Hyperliquid L1, Katana, Stable, XRPL EVM, Binance | $152.72M | +0.8% | 1.6y | 0.604 | 1.21x | $184.22M |
+| 43 | [Aera V3](https://www.aera.finance) | Onchain Capital Allocator | Base, Ethereum, Morph, Arbitrum, Optimism | $144.09M | +2.7% | 1.5y | 0.596 | 1.18x | $170.51M |
+| 44 | [DFDV Staked SOL](https://defidevcorp.com/?tab=dfdvSOLcom) | Liquid Staking | Solana | $140.30M | +11.7% | 1.4y | 0.606 | 1.21x | $169.70M |
+| 45 | [Clearstar](https://clearstar.xyz) | Risk Curators | Base, Flare, Ethereum, Monad, Hyperliquid L1, Katana, Starknet, Arc, Arbitrum, Hemi, Polygon, Unichain | $132.59M | +14.5% | 1.6y | 0.614 | 1.23x | $163.49M |
+| 46 | [Tonstakers LSD](https://tonstakers.com) | Liquid Staking | TON | $113.51M | -4.9% | 3.3y | 0.650 | 1.34x | $152.08M |
+| 47 | [FAssets](https://fassets.au.cc/) | Bridge | Ripple, Flare | $129.99M | +11.6% | 1.2y | 0.590 | 1.17x | $151.57M |
+| 48 | [Lofty](https://www.lofty.ai) | RWA | Algorand | $101.46M | +0.0% | 4.4y | 0.685 | 1.45x | $147.27M |
+| 49 | [Lightning Network](https://lightning.network/) | Payments | Bitcoin | $142.63M | +6.9% | n/a | 0.528 | 1.01x | $144.40M |
+| 50 | [R25](https://www.r25.xyz/) | RWA | Pharos, Sui | $125.64M | +22.3% | 0.7y | 0.575 | 1.13x | $141.56M |
+| 51 | [Curvance](https://app.curvance.com) | Lending | Monad | $124.10M | -3.1% | 1.1y | 0.552 | 1.07x | $132.71M |
+| 52 | [Nexus BTC](https://www.bit.com/) | Bridge | Bitcoin | $90.58M | +50.5% | 2.1y | 0.661 | 1.37x | $124.48M |
+| 53 | [Theo Network thUSD](https://app.theo.xyz/) | RWA | Ethereum | $125.66M | -1.6% | 0.3y | 0.517 | 0.99x | $123.86M |
+| 54 | [Ember](https://ember.so/) | RWA | Ethereum, Sui, Base, Pharos, Monad, Arbitrum, Binance | $110.27M | +4.1% | 1.3y | 0.563 | 1.10x | $120.85M |
+| 55 | [3Jane Lending](https://www.3jane.xyz/) | Uncollateralized Lending | Ethereum | $109.11M | +0.7% | 1.3y | 0.558 | 1.08x | $118.27M |
+| 56 | [Phantom SOL](https://phantom.com/) | Liquid Staking | Solana | $99.75M | +5.1% | 1.6y | 0.571 | 1.12x | $111.56M |
+| 57 | [JPool](https://app.jpool.one) | Liquid Staking | Solana | $77.25M | +6.8% | 5.0y | 0.670 | 1.40x | $108.51M |
+| 58 | [Tydro](https://tydro.com/) | Lending | Ink | $100.14M | n/a | 1.2y | 0.543 | 1.05x | $104.87M |
+| 59 | [Valos](https://valos.io/) | RWA | Monad | $106.87M | +0.1% | 0.4y | 0.511 | 0.97x | $103.93M |
+| 60 | [K3 Capital](https://k3.capital) | Risk Curators | Monad, Ethereum, Optimism, Base, Plasma, Hyperliquid L1, Arbitrum, Binance, Unichain, Avalanche | $89.73M | +5.0% | 1.6y | 0.561 | 1.09x | $98.02M |
+| 61 | [Re7 Labs](https://www.re7labs.xyz) | Risk Curators | Ethereum, World Chain, Base, Solana, Optimism, Starknet, Avalanche, Etherlink, TAC, Plume Mainnet, Linea, Binance, Sonic, Unichain, BOB, Berachain, Arc, Polygon, Plasma | $83.40M | +22.4% | 1.6y | 0.583 | 1.15x | $95.86M |
+| 62 | [Avant avUSD](https://app.avantprotocol.com/products) | Basis Trading | Avalanche | $88.72M | +2.7% | 1.6y | 0.556 | 1.08x | $95.75M |
+| 63 | [Shift DeFi](https://shiftdefi.com/) | Yield | Ethereum, Base | $99.81M | +0.1% | 0.2y | 0.495 | 0.94x | $93.56M |
+| 64 | [b14g](https://www.b14g.xyz/) | Restaking | Bitcoin, CORE, Babylon Genesis | $87.07M | -12.3% | 2.0y | 0.550 | 1.06x | $92.71M |
+| 65 | [Figure Markets Prime](https://www.figure.com/crypto-backed-loan/) | Lending | Provenance | $71.36M | +725.8% | 1.4y | 0.622 | 1.26x | $89.64M |
+| 66 | [Extended Perps](https://app.extended.exchange) | Derivatives | Arc, Ethereum, Starknet | $79.74M | +1.2% | 1.8y | 0.553 | 1.07x | $85.54M |
+| 67 | [Popdex Bridge](https://popdex.xyz/) | Canonical Bridge | Arbitrum, Morph | $91.63M | +1.0% | 0.2y | 0.488 | 0.92x | $84.64M |
+| 68 | [exSat Staking BTC](https://exsat.network/app/bridge) | Bridge | Bitcoin | $75.49M | +5.1% | 2.1y | 0.572 | 1.12x | $84.55M |
+| 69 | [IPOR Fusion](https://app.ipor.io/fusion) | Onchain Capital Allocator | Base, Ethereum, Hyperliquid L1, Arbitrum, Katana, Unichain, Plasma, Avalanche, Monad, Ink, Robinhood Chain, Flare | $69.52M | +11.2% | 2.3y | 0.582 | 1.15x | $79.60M |
+| 70 | [3F](https://www.3f.xyz/) | Leveraged Farming | Ethereum, Base | $69.32M | +52.2% | 0.6y | 0.565 | 1.10x | $76.37M |
+| 71 | [Reti Pooling](https://reti.nodely.io/) | Staking Pool | Algorand | $65.87M | +12.2% | 1.9y | 0.560 | 1.09x | $71.75M |
+| 72 | zkSync Era txBridge | Canonical Bridge | Ethereum | $78.47M | +7.8% | n/a | 0.474 | 0.89x | $70.05M |
+| 73 | [Keyrock](https://keyrock.com/) | Risk Curators | Arc, Ethereum | $78.65M | -4.7% | 0.3y | 0.468 | 0.88x | $69.37M |
+| 74 | [Bitget bgBTC](https://www.bitget.com/) | Bridge | Bitcoin | $68.21M | +6.4% | 1.2y | 0.519 | 0.99x | $67.54M |
+| 75 | [Gami Labs](https://gamilabs.io/) | Risk Curators | Stellar, Ethereum, Base, Flare, Avalanche, Robinhood Chain, Hemi | $72.65M | +2.8% | 0.6y | 0.487 | 0.92x | $66.82M |
+| 76 | [Bybit Staked SOL](https://www.bybit.com/en/web3/staking/BybitSOL) | Liquid Staking | Solana | $57.13M | +6.5% | 2.2y | 0.554 | 1.07x | $61.34M |
+| 77 | [Polymarket Perps](https://polymarket.com) | Derivatives | Polygon | $69.91M | +0.9% | 0.3y | 0.466 | 0.88x | $61.31M |
+| 78 | Phase Delegation | Liquid Staking | Solana | $66.97M | +7.3% | 0.3y | 0.474 | 0.89x | $59.84M |
+| 79 | [Circle Gateway](https://www.circle.com/gateway) | Cross Chain Bridge | Ethereum, Arc | $68.18M | -6.0% | 0.5y | 0.461 | 0.87x | $59.19M |
+| 80 | [Armitage by Wintermute](https://armitage.wintermute.com) | Risk Curators | Ethereum, Base | $65.54M | +0.2% | 0.6y | 0.474 | 0.89x | $58.54M |
+| 81 | [Stacks sBTC](https://docs.stacks.co/more-guides/sbtc) | Bridge | Bitcoin | $54.26M | +8.4% | 2.0y | 0.540 | 1.04x | $56.47M |
+| 82 | [StackingDAO](https://app.stackingdao.com) | Liquid Staking | Stacks | $47.64M | +5.0% | 3.0y | 0.573 | 1.12x | $53.42M |
+| 83 | [Arrakis Modular](https://arrakis.finance/) | Liquidity Manager | Ethereum, Base, Arbitrum, Plasma, Robinhood Chain, Binance | $50.83M | +6.0% | 2.2y | 0.538 | 1.04x | $52.64M |
+| 84 | [USDCx](https://www.circle.com/xreserve) | Stablecoin Wrapper | Ethereum | $60.73M | -2.5% | 0.5y | 0.457 | 0.86x | $52.18M |
+| 85 | [Flux Finance](https://fluxfinance.com) | Lending | Ethereum | $43.30M | +0.1% | 3.9y | 0.597 | 1.19x | $51.42M |
+| 86 | [Rysk V12](https://app.rysk.finance) | Options Vault | Hyperliquid L1, Ethereum | $50.50M | +9.5% | 1.5y | 0.508 | 0.97x | $48.75M |
+| 87 | [Tori Finance](https://tori.finance/) | Basis Trading | Ethereum | $55.81M | -8.2% | 0.5y | 0.440 | 0.83x | $46.09M |
+| 88 | [TxFlow Bridge](https://txflow.com/) | Bridge | Arbitrum, Ethereum, Solana, Bitcoin, Binance, Base, Sui, Polygon, Doge, Avalanche, Tron, Optimism, Aptos, Hyperliquid L1, Ripple | $51.35M | +8.8% | 0.7y | 0.469 | 0.88x | $45.37M |
+| 89 | AZverse Perps | Derivatives | Arbitrum, Binance, Ethereum, Bitcoin, Berachain | $52.15M | +0.1% | 0.4y | 0.442 | 0.83x | $43.32M |
+| 90 | [Tulipa Capital](https://www.tulipa.capital) | Risk Curators | Ethereum, Base, Avalanche, Berachain, Binance, BOB, Monad, TAC | $43.76M | +12.8% | 1.6y | 0.507 | 0.96x | $42.17M |
+| 91 | [SolvBTC LSTs](https://solv.finance) | Restaked BTC | Ethereum, Bitcoin | $41.84M | +6.6% | 2.2y | 0.523 | 1.00x | $41.82M |
+| 92 | [JagPool Staked SOL](https://www.jagpool.xyz/) | Liquid Staking | Solana | $46.79M | +7.3% | 0.9y | 0.469 | 0.88x | $41.29M |
+| 93 | [Loopscale Lending](https://loop.sl) | Lending | Solana | $44.01M | +2.4% | 1.4y | 0.481 | 0.91x | $40.00M |
+| 94 | [Zircuit Staking](https://app.zircuit.com/liquidity-hub) | Farm | Ethereum, Zircuit | $37.50M | +11.7% | 2.8y | 0.551 | 1.07x | $39.99M |
+| 95 | [Exponent Yield Exchange](https://www.exponent.finance/) | Yield | Solana | $41.97M | +1.4% | 1.9y | 0.498 | 0.94x | $39.65M |
+| 96 | [RSK Bridge](https://rootstock.io/) | Canonical Bridge | Bitcoin, Ethereum, RSK | $48.83M | +6.6% | n/a | 0.427 | 0.80x | $39.14M |
+| 97 | [Arcus Perps](https://arcus.xyz/) | Derivatives | Robinhood Chain | $47.52M | -0.4% | 0.5y | 0.436 | 0.82x | $38.86M |
+| 98 | [RHEA LST](https://www.rhea.finance/) | Liquid Staking | Near | $43.01M | -1.6% | 1.1y | 0.457 | 0.86x | $36.97M |
+| 99 | [Solv Strategies](https://solv.finance) | Onchain Capital Allocator | Binance, Avalanche, Ethereum, Berachain, BOB | $39.37M | +6.3% | 1.6y | 0.488 | 0.92x | $36.32M |
+| 100 | [Firelight](https://firelight.finance/) | Insurance | Flare | $41.04M | +10.7% | 1.0y | 0.469 | 0.88x | $36.29M |
 
 ## Research checklists
 
@@ -269,21 +269,21 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 17. Liquid Collective
+### 17. Aster Bridge
 
-- [ ] Verify the official site (https://liquidcollective.io) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@liquid_col); ignore impersonators and unsolicited DMs.
-- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
+- [ ] Verify the official site (https://www.asterdex.com) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@Aster_DEX); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 18. Aster Bridge
+### 18. Liquid Collective
 
-- [ ] Verify the official site (https://www.asterdex.com) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@Aster_DEX); ignore impersonators and unsolicited DMs.
-- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Verify the official site (https://liquidcollective.io) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@liquid_col); ignore impersonators and unsolicited DMs.
+- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
@@ -389,10 +389,10 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 29. BitFi Basis
+### 29. Figure Markets Exchange
 
-- [ ] Verify the official site (https://www.bitfi.one) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@Bitfi_Org); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://www.figuremarkets.com/crypto-exchange/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@figuremarkets); ignore impersonators and unsolicited DMs.
 - [ ] No audits are recorded in the data — treat contract risk as unverified.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
@@ -419,7 +419,17 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 32. Obex
+### 32. BitFi Basis
+
+- [ ] Verify the official site (https://www.bitfi.one) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@Bitfi_Org); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 33. Obex
 
 - [ ] Find the official site from a second independent source; no URL is recorded in the data.
 - [ ] Confirm announcements only through official channels; ignore impersonators and unsolicited DMs.
@@ -429,7 +439,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 33. Stellar DeFi Hub
+### 34. Stellar DeFi Hub
 
 - [ ] Verify the official site (https://stellardefihub.com/) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@stellardefihub); ignore impersonators and unsolicited DMs.
@@ -439,20 +449,10 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 34. Mellow Core
+### 35. Mellow Core
 
 - [ ] Verify the official site (https://app.mellow.finance/vaults) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@mellowprotocol); ignore impersonators and unsolicited DMs.
-- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 35. Lagoon
-
-- [ ] Verify the official site (https://lagoon.finance) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@lagoon_finance); ignore impersonators and unsolicited DMs.
 - [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
@@ -469,11 +469,11 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 37. RockawayX
+### 37. Lagoon
 
-- [ ] Verify the official site (https://rockawayx.com/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@Rockaway_X); ignore impersonators and unsolicited DMs.
-- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Verify the official site (https://lagoon.finance) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@lagoon_finance); ignore impersonators and unsolicited DMs.
+- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
@@ -489,27 +489,17 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 39. Hive Protocol
+### 39. RockawayX
 
-- [ ] Verify the official site (https://hive.bsquared.network/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@BsquaredNetwork); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://rockawayx.com/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@Rockaway_X); ignore impersonators and unsolicited DMs.
 - [ ] No audits are recorded in the data — treat contract risk as unverified.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 40. Hyperithm
-
-- [ ] Verify the official site (https://www.hyperithm.com) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@hyperithm); ignore impersonators and unsolicited DMs.
-- [ ] No audits are recorded in the data — treat contract risk as unverified.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 41. stHYPE
+### 40. stHYPE
 
 - [ ] Verify the official site (https://app.valantis.xyz) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@stakedhype); ignore impersonators and unsolicited DMs.
@@ -519,10 +509,20 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 42. Figure Markets Exchange
+### 41. Hive Protocol
 
-- [ ] Verify the official site (https://www.figuremarkets.com/crypto-exchange/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@figuremarkets); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://hive.bsquared.network/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@BsquaredNetwork); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 42. Hyperithm
+
+- [ ] Verify the official site (https://www.hyperithm.com) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@hyperithm); ignore impersonators and unsolicited DMs.
 - [ ] No audits are recorded in the data — treat contract risk as unverified.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
@@ -569,20 +569,20 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 47. Lofty
+### 47. FAssets
 
-- [ ] Verify the official site (https://www.lofty.ai) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@lofty_ai); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://fassets.au.cc/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@FlareNetworks); ignore impersonators and unsolicited DMs.
 - [ ] No audits are recorded in the data — treat contract risk as unverified.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 48. FAssets
+### 48. Lofty
 
-- [ ] Verify the official site (https://fassets.au.cc/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@FlareNetworks); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://www.lofty.ai) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@lofty_ai); ignore impersonators and unsolicited DMs.
 - [ ] No audits are recorded in the data — treat contract risk as unverified.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
@@ -599,7 +599,17 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 50. Curvance
+### 50. R25
+
+- [ ] Verify the official site (https://www.r25.xyz/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@R25Official); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 51. Curvance
 
 - [ ] Verify the official site (https://app.curvance.com) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@Curvance); ignore impersonators and unsolicited DMs.
@@ -609,20 +619,10 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 51. Nexus BTC
+### 52. Nexus BTC
 
 - [ ] Verify the official site (https://www.bit.com/) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@Matrixport_EN); ignore impersonators and unsolicited DMs.
-- [ ] No audits are recorded in the data — treat contract risk as unverified.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 52. R25
-
-- [ ] Verify the official site (https://www.r25.xyz/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@R25Official); ignore impersonators and unsolicited DMs.
 - [ ] No audits are recorded in the data — treat contract risk as unverified.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
@@ -639,20 +639,20 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 54. 3Jane Lending
+### 54. Ember
 
-- [ ] Verify the official site (https://www.3jane.xyz/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@3janexyz); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://ember.so/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@EmberProtocol); ignore impersonators and unsolicited DMs.
 - [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 55. Ember
+### 55. 3Jane Lending
 
-- [ ] Verify the official site (https://ember.so/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@EmberProtocol); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://www.3jane.xyz/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@3janexyz); ignore impersonators and unsolicited DMs.
 - [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
@@ -699,17 +699,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 60. Avant avUSD
-
-- [ ] Verify the official site (https://app.avantprotocol.com/products) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@avantprotocol); ignore impersonators and unsolicited DMs.
-- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 61. K3 Capital
+### 60. K3 Capital
 
 - [ ] Verify the official site (https://k3.capital) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@k3_capital); ignore impersonators and unsolicited DMs.
@@ -719,27 +709,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 62. Shift DeFi
-
-- [ ] Verify the official site (https://shiftdefi.com/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@Shift_DeFi); ignore impersonators and unsolicited DMs.
-- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 63. b14g
-
-- [ ] Verify the official site (https://www.b14g.xyz/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@b14g_network); ignore impersonators and unsolicited DMs.
-- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 64. Re7 Labs
+### 61. Re7 Labs
 
 - [ ] Verify the official site (https://www.re7labs.xyz) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@Re7Labs); ignore impersonators and unsolicited DMs.
@@ -749,7 +719,47 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 65. Extended Perps
+### 62. Avant avUSD
+
+- [ ] Verify the official site (https://app.avantprotocol.com/products) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@avantprotocol); ignore impersonators and unsolicited DMs.
+- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 63. Shift DeFi
+
+- [ ] Verify the official site (https://shiftdefi.com/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@Shift_DeFi); ignore impersonators and unsolicited DMs.
+- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 64. b14g
+
+- [ ] Verify the official site (https://www.b14g.xyz/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@b14g_network); ignore impersonators and unsolicited DMs.
+- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 65. Figure Markets Prime
+
+- [ ] Verify the official site (https://www.figure.com/crypto-backed-loan/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@figuremarkets); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 66. Extended Perps
 
 - [ ] Verify the official site (https://app.extended.exchange) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@extendedapp); ignore impersonators and unsolicited DMs.
@@ -759,7 +769,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 66. Popdex Bridge
+### 67. Popdex Bridge
 
 - [ ] Verify the official site (https://popdex.xyz/) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@popdex_); ignore impersonators and unsolicited DMs.
@@ -769,7 +779,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 67. exSat Staking BTC
+### 68. exSat Staking BTC
 
 - [ ] Verify the official site (https://exsat.network/app/bridge) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@exSatNetwork); ignore impersonators and unsolicited DMs.
@@ -779,7 +789,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 68. IPOR Fusion
+### 69. IPOR Fusion
 
 - [ ] Verify the official site (https://app.ipor.io/fusion) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@ipor_io); ignore impersonators and unsolicited DMs.
@@ -789,47 +799,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 69. Keyrock
-
-- [ ] Verify the official site (https://keyrock.com/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@keyrock); ignore impersonators and unsolicited DMs.
-- [ ] No audits are recorded in the data — treat contract risk as unverified.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 70. zkSync Era txBridge
-
-- [ ] Find the official site from a second independent source; no URL is recorded in the data.
-- [ ] Confirm announcements only on the official account (@txSync_io); ignore impersonators and unsolicited DMs.
-- [ ] No audits are recorded in the data — treat contract risk as unverified.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 71. Gami Labs
-
-- [ ] Verify the official site (https://gamilabs.io/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@GamiLabs); ignore impersonators and unsolicited DMs.
-- [ ] No audits are recorded in the data — treat contract risk as unverified.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 72. Bitget bgBTC
-
-- [ ] Verify the official site (https://www.bitget.com/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@bitget); ignore impersonators and unsolicited DMs.
-- [ ] No audits are recorded in the data — treat contract risk as unverified.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 73. 3F
+### 70. 3F
 
 - [ ] Verify the official site (https://www.3f.xyz/) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@3f_xyz); ignore impersonators and unsolicited DMs.
@@ -839,17 +809,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 74. Circle Gateway
-
-- [ ] Verify the official site (https://www.circle.com/gateway) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@circle); ignore impersonators and unsolicited DMs.
-- [ ] No audits are recorded in the data — treat contract risk as unverified.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 75. Reti Pooling
+### 71. Reti Pooling
 
 - [ ] Verify the official site (https://reti.nodely.io/) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@txnlab); ignore impersonators and unsolicited DMs.
@@ -859,17 +819,47 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 76. Polymarket Perps
+### 72. zkSync Era txBridge
 
-- [ ] Verify the official site (https://polymarket.com) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@Polymarket); ignore impersonators and unsolicited DMs.
+- [ ] Find the official site from a second independent source; no URL is recorded in the data.
+- [ ] Confirm announcements only on the official account (@txSync_io); ignore impersonators and unsolicited DMs.
 - [ ] No audits are recorded in the data — treat contract risk as unverified.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 77. Bybit Staked SOL
+### 73. Keyrock
+
+- [ ] Verify the official site (https://keyrock.com/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@keyrock); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 74. Bitget bgBTC
+
+- [ ] Verify the official site (https://www.bitget.com/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@bitget); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 75. Gami Labs
+
+- [ ] Verify the official site (https://gamilabs.io/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@GamiLabs); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 76. Bybit Staked SOL
 
 - [ ] Verify the official site (https://www.bybit.com/en/web3/staking/BybitSOL) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@Bybit_Web3); ignore impersonators and unsolicited DMs.
@@ -879,17 +869,17 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 78. Armitage by Wintermute
+### 77. Polymarket Perps
 
-- [ ] Verify the official site (https://armitage.wintermute.com) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@wintermute_t); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://polymarket.com) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@Polymarket); ignore impersonators and unsolicited DMs.
 - [ ] No audits are recorded in the data — treat contract risk as unverified.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 79. Phase Delegation
+### 78. Phase Delegation
 
 - [ ] Find the official site from a second independent source; no URL is recorded in the data.
 - [ ] Confirm announcements only on the official account (@phase_); ignore impersonators and unsolicited DMs.
@@ -899,7 +889,27 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 80. Stacks sBTC
+### 79. Circle Gateway
+
+- [ ] Verify the official site (https://www.circle.com/gateway) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@circle); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 80. Armitage by Wintermute
+
+- [ ] Verify the official site (https://armitage.wintermute.com) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@wintermute_t); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 81. Stacks sBTC
 
 - [ ] Verify the official site (https://docs.stacks.co/more-guides/sbtc) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@Stacks); ignore impersonators and unsolicited DMs.
@@ -909,7 +919,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 81. StackingDAO
+### 82. StackingDAO
 
 - [ ] Verify the official site (https://app.stackingdao.com) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@StackingDao); ignore impersonators and unsolicited DMs.
@@ -919,17 +929,17 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 82. Tori Finance
+### 83. Arrakis Modular
 
-- [ ] Verify the official site (https://tori.finance/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@tori_finance); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://arrakis.finance/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@ArrakisFinance); ignore impersonators and unsolicited DMs.
 - [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 83. USDCx
+### 84. USDCx
 
 - [ ] Verify the official site (https://www.circle.com/xreserve) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@circle); ignore impersonators and unsolicited DMs.
@@ -939,21 +949,11 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 84. Flux Finance
+### 85. Flux Finance
 
 - [ ] Verify the official site (https://fluxfinance.com) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@FluxDeFi); ignore impersonators and unsolicited DMs.
 - [ ] No audits are recorded in the data — treat contract risk as unverified.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 85. Arrakis Modular
-
-- [ ] Verify the official site (https://arrakis.finance/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@ArrakisFinance); ignore impersonators and unsolicited DMs.
-- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
@@ -969,7 +969,17 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 87. TxFlow Bridge
+### 87. Tori Finance
+
+- [ ] Verify the official site (https://tori.finance/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@tori_finance); ignore impersonators and unsolicited DMs.
+- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 88. TxFlow Bridge
 
 - [ ] Verify the official site (https://txflow.com/) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@TxFlow_L1); ignore impersonators and unsolicited DMs.
@@ -979,7 +989,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 88. AZverse Perps
+### 89. AZverse Perps
 
 - [ ] Find the official site from a second independent source; no URL is recorded in the data.
 - [ ] Confirm announcements only on the official account (@AZverse_Global); ignore impersonators and unsolicited DMs.
@@ -989,7 +999,7 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 89. Tulipa Capital
+### 90. Tulipa Capital
 
 - [ ] Verify the official site (https://www.tulipa.capital) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@tulipacapital); ignore impersonators and unsolicited DMs.
@@ -999,21 +1009,11 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 90. SolvBTC LSTs
+### 91. SolvBTC LSTs
 
 - [ ] Verify the official site (https://solv.finance) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@SolvProtocol); ignore impersonators and unsolicited DMs.
 - [ ] No audits are recorded in the data — treat contract risk as unverified.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 91. Exponent Yield Exchange
-
-- [ ] Verify the official site (https://www.exponent.finance/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@ExponentFinance); ignore impersonators and unsolicited DMs.
-- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
@@ -1039,20 +1039,20 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 94. Arcus Perps
+### 94. Zircuit Staking
 
-- [ ] Verify the official site (https://arcus.xyz/) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@arcus_xyz); ignore impersonators and unsolicited DMs.
-- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Verify the official site (https://app.zircuit.com/liquidity-hub) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@ZircuitL2); ignore impersonators and unsolicited DMs.
+- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 95. Zircuit Staking
+### 95. Exponent Yield Exchange
 
-- [ ] Verify the official site (https://app.zircuit.com/liquidity-hub) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@ZircuitL2); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://www.exponent.finance/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@ExponentFinance); ignore impersonators and unsolicited DMs.
 - [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
@@ -1069,7 +1069,27 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 97. Solv Strategies
+### 97. Arcus Perps
+
+- [ ] Verify the official site (https://arcus.xyz/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@arcus_xyz); ignore impersonators and unsolicited DMs.
+- [ ] No audits are recorded in the data — treat contract risk as unverified.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 98. RHEA LST
+
+- [ ] Verify the official site (https://www.rhea.finance/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@rhea_finance); ignore impersonators and unsolicited DMs.
+- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
+- [ ] Source code is not recorded as open — you cannot independently review the contracts.
+- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
+- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
+- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
+
+### 99. Solv Strategies
 
 - [ ] Verify the official site (https://solv.finance) from a second independent source before trusting any link.
 - [ ] Confirm announcements only on the official account (@SolvProtocol); ignore impersonators and unsolicited DMs.
@@ -1079,30 +1099,10 @@ Generated 2026-12-23T09:54:10.488Z from https://api.llama.fi/protocols. Scanned 
 - [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
 - [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
 
-### 98. Yuzu Money
+### 100. Firelight
 
-- [ ] Verify the official site (https://app.yuzu.money) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@YuzuMoneyX); ignore impersonators and unsolicited DMs.
-- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 99. Noon
-
-- [ ] Verify the official site (https://app.noon.capital) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@noon_capital); ignore impersonators and unsolicited DMs.
-- [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
-- [ ] Source code is not recorded as open — you cannot independently review the contracts.
-- [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
-- [ ] Never follow a token-claim link from search ads, DMs, or reply threads — fake claim sites are the most common way users lose funds. A real launch is announced on the official site first.
-- [ ] This ranking is a research starting point, not financial advice. A protocol may never launch a token.
-
-### 100. Axis
-
-- [ ] Verify the official site (https://axis.to) from a second independent source before trusting any link.
-- [ ] Confirm announcements only on the official account (@AxisFDN); ignore impersonators and unsolicited DMs.
+- [ ] Verify the official site (https://firelight.finance/) from a second independent source before trusting any link.
+- [ ] Confirm announcements only on the official account (@Firelightfi); ignore impersonators and unsolicited DMs.
 - [ ] Read the 2 recorded audit report(s) and check what was in scope and whether findings were fixed.
 - [ ] Source code is not recorded as open — you cannot independently review the contracts.
 - [ ] Sanity-check the TVL figure and its trend on DefiLlama; a single snapshot can be gamed or stale.
